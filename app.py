@@ -11,5 +11,12 @@ def get_time():
     })
 
 
+@app.route("/metrics", methods=["GET"])
+def get_metrics():
+    return jsonify({
+        "count": 50
+    })
+
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
